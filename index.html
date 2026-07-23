@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>PitoySenpai</title>
+</head>
+<body>
+    <img src="pictures/miku.png" class="bg">
+    <header>
+        <div>
+     <div class="logo"><span>tonyooo</span></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="account.php">Account</a></li>
+                <li style="position:relative;">
+                    <input type="text" id="searchInput" placeholder="search..." autocomplete="off" onkeyup="searchMovies(this.value)" onfocus="searchMovies(this.value)">
+                    <div id="searchDropdown"></div>
+                </li>
+            </ul>
+        </nav>
+        </div>
+    </header>
+    <h1>PITOYSENPAI</h1>
+    <p>Feel free to browse <:</p>
+    <div class="categories">
+        <nav>
+            <a href="#" class="cat-btn active" onclick="filterCategory('all',this)">All</a>
+            <a href="#" class="cat-btn" onclick="filterCategory('action',this)">Action</a>
+            <a href="#" class="cat-btn" onclick="filterCategory('adventure',this)">Adventure</a>
+            <a href="#" class="cat-btn" onclick="filterCategory('romance',this)">Romance</a>
+            <a href="#" class="cat-btn" onclick="filterCategory('comedy',this)">Comedy</a>
+            <a href="#" class="cat-btn" onclick="filterCategory('drama',this)">Drama</a>
+        </nav>
+    </div>
+    <div class="container" id="all">
+        <div class="movie-card" data-category="romance">
+            <a href="https://drive.google.com/file/d/1zw4RwMKVYNVVZyVugS93Ahm_LDyQAEJx/view?usp=drive_link" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/tuFaWiqX0TXoWu7DGNcmX3UW7sT.jpg" alt="A Silent Voice Tagalog">
+            <h3>A Silent Voice</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="romance">
+            <a href="https://streamimdb.ru/embed/movie/tt29552248" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg" alt="Swapped Tagalog">
+            <h3>Swapped</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="romance">
+            <a href="https://streamimdb.ru/embed/movie/tt9426210" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/qgrk7r1fV4IjuoeiGS5HOhXNdLJ.jpg" alt="Weathering with You Tagalog">
+            <h3>Weathering with You</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="romance">
+            <a href="https://streamimdb.ru/embed/movie/tt6317962" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/gHhEL207XUDeDsHyqLr4h37LKka.jpg" alt="Fireworks Tagalog">
+            <h3>Fireworks</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="romance">
+            <a href="https://streamimdb.ru/embed/movie/tt5311514" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/q719jXXEzOoYaps6babgKnONONX.jpg" alt="Your Name Tagalog">
+            <h3>Your Name</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="action">
+            <a href="https://streamimdb.ru/embed/movie/tt9362722" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg" alt="Spider-Man: Across the Spider-Verse Tagalog">
+            <h3>Spider-Man: Across the Spider-Verse</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="action">
+            <a href="https://streamimdb.ru/embed/movie/tt38121182" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/23oJaeBh0FDk2mQ2P240PU9Xxfh.jpg" alt="Jujutsu Kaisen 0 Tagalog">
+            <h3>Jujutsu Kaisen</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="action">
+            <a href="https://streamimdb.ru/embed/tv/tt2560140" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/ihuDg9TeRzoOhv2cZVA8gi50NFl.jpg" alt="Attack on Titan Tagalog">
+            <h3>Attack on Titan</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="action">
+            <a href="https://streamimdb.ru/embed/movie/tt1125254" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/sN4HyDkBFGtNNg9fm2iETQNUMSt.jpg" alt="Dragon Ball Z: Cooler's Revenge Tagalog">
+            <h3>Dragon Ball Z: Cooler's Revenge</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="action">
+            <a href="https://streamimdb.ru/embed/movie/tt3819668" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/soq3AxjALdBfdPAm8H7yuMmNL5Y.jpg" alt="Dragon Ball Z: Resurrection F Tagalog">
+            <h3>Dragon Ball Z: Resurrection 'F'</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="action">
+            <a href="https://streamimdb.ru/embed/movie/tt5058340" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/cDBV5mIMc8h0dsRHF43rUUk3I0O.jpg" alt="Death Note: Light Up the New World Tagalog">
+            <h3>Death Note: Light Up the New World</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="action">
+            <a href="https://streamimdb.ru/embed/movie/tt2375379" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/gLyelbsRYljP2iWiD5iubA02kBA.jpg" alt="One Piece Film: Z Tagalog">
+            <h3>One Piece Film: Z</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="action">
+            <a href="https://streamimdb.ru/embed/movie/tt5251328" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/OAXCENRg0smntp0uPhTQMPxs0O.jpg" alt="One Piece Film: GOLD Tagalog">
+            <h3>One Piece Film: GOLD</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="action">
+            <a href="https://streamimdb.ru/embed/movie/tt1485763" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/z9S39hH4IOX9Hmtn3zho3Wdqem8.jpg" alt="One Piece Film: Strong World Tagalog">
+            <h3>One Piece Film: Strong World</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="action">
+            <a href="https://streamimdb.ru/embed/movie/tt5815944" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/m6MzYJVfXMjN4E1JB2pc1iud3gI.jpg" alt="Tokyo Ghoul Live Action Tagalog">
+            <h3>Tokyo Ghoul Live Action</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="adventure">
+            <a href="https://streamimdb.ru/embed/movie/tt9471678" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/j886YEkIUsiImY53px5VHKD4lRa.jpg" alt="Ultraman: Rising Tagalog">
+            <h3>Ultraman: Rising</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="adventure">
+            <a href="https://streamimdb.ru/embed/movie/tt8637498" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/i6ye8ueFhVE5pXatgyRrZ83LBD8.jpg" alt="The Monkey King Tagalog">
+            <h3>The Monkey King</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="adventure">
+            <a href="https://streamimdb.ru/embed/movie/tt26743210" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/ygGmAO60t8GyqUo9xYeYxSZAR3b.jpg" alt="How to Train Your Dragon Tagalog">
+            <h3>How to Train Your Dragon</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="adventure">
+            <a href="https://streamimdb.ru/embed/movie/tt6139732" target="_blank">
+            <img src="https://image.tmdb.org/t/p/w185/fhyun1mja3WwQsYr1a3x1x9BttP.jpg" alt="Aladdin Tagalog">
+            <h3>Aladdin</h3>
+            </a>
+        </div>
+        <div class="movie-card" data-category="adventure">
+            <a href="https://streamimdb.ru/embed/movie/tt10621032"></a>
+            <img src="https://image.tmdb.org/t/p/w185/bZRnMvO7YLttRWOi1AvqiZIEQGk.jpg" alt="Lupin the Third: The Pursuit of Harimao's Treasure Tagalog">
+            <h3>Lupin the Third: The Pursuit of Harimao's Treasure</h3>
+        </div>
+        <div class="movie-card" data-category="adventure">
+            <img src="https://image.tmdb.org/t/p/w185/xlIQf4y9eB14iYzNN142tROIWON.jpg" alt="SPY x FAMILY CODE: White Tagalog">
+            <h3>SPY x FAMILY CODE: White</h3>
+        </div>
+        <div class="movie-card" data-category="comedy">
+            <img src="https://image.tmdb.org/t/p/w185/o5ENtNf4uNACilr90RNTIhd2CtU.jpg" alt="HK: Forbidden Super Hero Tagalog">
+            <h3>HK: Forbidden Super Hero</h3>
+        </div>
+        <div class="movie-card" data-category="comedy">
+            <img src="https://image.tmdb.org/t/p/w185/tTDsCVlDA8QR4Dc6t6nERfwl5z.jpg" alt="Surf's Up Tagalog">
+            <h3>Surf's Up</h3>
+        </div>
+        <div class="movie-card" data-category="comedy">
+            <img src="https://image.tmdb.org/t/p/w185/snGwr2gag4Fcgx2OGmH9otl6ofW.jpg" alt="The Lego Batman Movie Tagalog">
+            <h3>The Lego Batman Movie</h3>
+        </div>
+        <div class="movie-card" data-category="comedy">
+            <img src="https://image.tmdb.org/t/p/w185/2WDmjUlSAPlA27i2OwEC7sRTFw3.jpg" alt="The SpongeBob Movie: Sponge Out of Water Tagalog">
+            <h3>The SpongeBob Movie: Sponge Out of Water</h3>
+        </div>
+        <div class="movie-card" data-category="comedy">
+            <img src="https://image.tmdb.org/t/p/w185/cbTJFJ932MiuxjGdSucTh8o1yOi.jpg" alt="Yo-Kai Watch: The Movie Tagalog">
+            <h3>Yo-Kai Watch: The Movie</h3>
+        </div>
+        <div class="movie-card" data-category="drama">
+            <img src="https://image.tmdb.org/t/p/w185/97PnJGDjDTn3WjsEK1XQQDETzuj.jpg" alt="Slam Dunk 2: National Tournament Tagalog">
+            <h3>Slam Dunk 2: National Tournament</h3>
+        </div>
+        <div class="movie-card" data-category="drama">
+            <img src="https://image.tmdb.org/t/p/w185/vBv8iOFPLnXmtELUjcFc7OKHsR4.jpg" alt="Stand by Me Doraemon 2 Tagalog">
+            <h3>Stand by Me Doraemon 2</h3>
+        </div>
+        <div class="movie-card" data-category="drama">
+            <img src="https://image.tmdb.org/t/p/w185/dZOcwqxurYhDyjmdnhYcGnn1agL.jpg" alt="The Peanuts Movie Tagalog">
+            <h3>The Peanuts Movie</h3>
+        </div>
+        <div class="movie-card" data-category="drama">
+            <img src="https://image.tmdb.org/t/p/w185/wc7XQbfx6EIQqCuvmBMt3aisb2Y.jpg" alt="Stand by Me Doraemon Tagalog">
+            <h3>Stand by Me Doraemon</h3>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2026 PitoySenpai. All rights reserved.</p>
+    </footer>
+
+<style>
+#searchInput {
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    width: 160px;
+}
+#searchDropdown {
+    display: none;
+    position: absolute;
+    top: 110%;
+    left: 0;
+    background: rgba(20,20,20,0.97);
+    border-radius: 10px;
+    min-width: 220px;
+    max-height: 320px;
+    overflow-y: auto;
+    z-index: 999;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.7);
+}
+#searchDropdown .sd-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    text-decoration: none;
+}
+#searchDropdown .sd-item:hover { background: rgba(255,255,255,0.1); }
+#searchDropdown .sd-item img { width: 38px; height: 55px; object-fit: cover; border-radius: 5px; }
+#searchDropdown .sd-item span { color: white; font-size: 14px; }
+#searchDropdown .sd-none { color: #aaa; padding: 12px; text-align: center; font-size: 14px; }
+.cat-btn.active { color: yellow !important; border-bottom: 2px solid yellow; }
+</style>
+
+<script>
+function filterCategory(cat, el) {
+    event.preventDefault();
+    document.querySelectorAll('.cat-btn').forEach(function(b){ b.classList.remove('active'); });
+    el.classList.add('active');
+    document.querySelectorAll('.movie-card').forEach(function(card) {
+        if (cat === 'all' || card.dataset.category === cat) {
+            card.style.display = '';
+        } else {
+            card.style.display = 'none';
+        }
+    });
+}
+
+function searchMovies(query) {
+    var dropdown = document.getElementById('searchDropdown');
+    var cards = document.querySelectorAll('.movie-card');
+    var q = query.trim().toLowerCase();
+    if (!q) { dropdown.style.display = 'none'; dropdown.innerHTML = ''; return; }
+    var html = '';
+    cards.forEach(function(card) {
+        var title = card.querySelector('h3').textContent;
+        var img = card.querySelector('img').src;
+        var anchor = card.querySelector('a');
+        var link = anchor ? anchor.href : '#';
+        if (title.toLowerCase().includes(q)) {
+            html += '<a class="sd-item" href="' + link + '" target="_blank"><img src="' + img + '" alt="' + title + '"><span>' + title + '</span></a>';
+        }
+    });
+    dropdown.innerHTML = html || '<div class="sd-none">No results found</div>';
+    dropdown.style.display = 'block';
+}
+
+document.addEventListener('click', function(e) {
+    var input = document.getElementById('searchInput');
+    var dropdown = document.getElementById('searchDropdown');
+    if (!input.contains(e.target) && !dropdown.contains(e.target)) {
+        dropdown.style.display = 'none';
+    }
+});
+</script>
+</body>
+</html>
